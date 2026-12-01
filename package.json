@@ -15,17 +15,17 @@
     "verify": "npm run check && npm test && npm run build && node scripts/verify-build.mjs"
   },
   "dependencies": {
-    "@astrojs/sitemap": "^3.7.4",
-    "astro": "^7.3.1",
-    "maplibre-gl": "^5.24.0"
+    "@astrojs/sitemap": "^3.7.6",
+    "astro": "^7.4.13",
+    "maplibre-gl": "^6.20.0"
   },
   "devDependencies": {
-    "@astrojs/check": "^0.9.10",
-    "@axe-core/playwright": "^4.13.0",
+    "@astrojs/check": "^0.9.12",
+    "@axe-core/playwright": "^4.14.1",
     "@fontsource/cinzel": "^5.3.0",
-    "@playwright/test": "^1.63.0",
-    "sharp": "^0.35.4",
-    "typescript": "^6.0.3",
+    "@playwright/test": "^1.65.1",
+    "sharp": "^0.35.5",
+    "typescript": "^7.0.2",
     "yaml": "^2.9.0"
   }
 }
